@@ -1,25 +1,27 @@
 <!DOCTYPE html>
 <html>
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- <meta name="Title" content="Reliable Healthcare Solutions | Hospital Management System"> -->
-	<meta name="description" content="Efficient and healthcare solutions with our Hospital Management System, designed to streamline operations, enhance patient care, and improve hospital management.">
-    <meta name="Keywords" content="hospital management, healthcare solutions, patient care, hospital operations, medical software, healthcare management, hospital software, efficient healthcare.">
-    
-	<title>Reliable Healthcare Solutions | Hospital Management System</title>
 
-	<!-- <link rel="shortcut icon" href="assets/images/fav.jpg"> -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- <meta name="Title" content="Reliable Healthcare Solutions | Hospital Management System"> -->
+    <meta name="description" content="Efficient and healthcare solutions with our Hospital Management System, designed to streamline operations, enhance patient care, and improve hospital management.">
+    <meta name="Keywords" content="hospital management, healthcare solutions, patient care, hospital operations, medical software, healthcare management, hospital software, efficient healthcare.">
+
+    <title>Reliable Healthcare Solutions | Hospital Management System</title>
+
+    <!-- <link rel="shortcut icon" href="assets/images/fav.jpg"> -->
     <!-- <link rel="stylesheet" href="assets/css/bootstrap.min.css"> -->
     <!-- <link rel="stylesheet" href="assets/css/fontawsom-all.min.css"> -->
     <!-- <link rel="stylesheet" href="assets/css/animate.css"> -->
-	<link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
 </head>
+
 <body>
     <?php
-		include("include/header.php");
-	?>
-	<!-- ################# Slider Starts Here#######################--->
+    include("include/header.php");
+    ?>
+    <!-- ################# Slider Starts Here#######################--->
 
     <section>
         <div style="margin-top: 50px;"></div>
@@ -33,7 +35,7 @@
                             <button class="btn btn-success my-3" style="margin-left: 25%;">More Information</button>
                         </a>
                     </div>
-                    <div class="col-md-4 mx-1 my-4 shadow" >
+                    <div class="col-md-4 mx-1 my-4 shadow">
                         <img src="img/patient.jpg" style="width:100%">
                         <h5 class="text-center">That We Can Take Good Care Now</h5>
                         <a href="account.php">
@@ -56,22 +58,22 @@
     <section class="about-us">
         <div class="container">
             <div class="col-md-12 my-4 shadow">
-                    <h1 style="text-align: center;">Welcome to Our Hospital Management System</h1>
-                    <p style="text-align: center;">HMS has been an informational web guide for those who are struggling with substance use disorders and co-occurring behavioral and mental health disorders. HMS works with nationally recognized treatment facilities to provide treatment counseling, rehab placement and insurance/financial consultations for those seeking help.</p>
-                    <p style="text-align: center;">Our team at HMS is responsible for reaching out to relevant partners and spreading awareness about addiction and recovery. Their collective hope is that the information on this site will help reduce the stigma of addiction and empower people to find the treatment they deserve.</p>
+                <h1 style="text-align: center;">Welcome to Our Hospital Management System</h1>
+                <p style="text-align: center;">HMS has been an informational web guide for those who are struggling with substance use disorders and co-occurring behavioral and mental health disorders. HMS works with nationally recognized treatment facilities to provide treatment counseling, rehab placement and insurance/financial consultations for those seeking help.</p>
+                <p style="text-align: center;">Our team at HMS is responsible for reaching out to relevant partners and spreading awareness about addiction and recovery. Their collective hope is that the information on this site will help reduce the stigma of addiction and empower people to find the treatment they deserve.</p>
             </div>
         </div>
     </section>
-    
 
 
-<!-- ################# Our Departments Starts Here#######################--->
+
+    <!-- ################# Our Departments Starts Here#######################--->
 
 
-<section id="services" class="key-features department">
+    <section id="services" class="key-features department">
         <div class="container">
             <div class="col-md-12 my-4 shadow">
-                <div class="inner-title" style=text-aglin>
+                <div class="inner-title" style="text-align: center;">
 
                     <h2 style="text-align: center;">Our Key Features</h2>
                     <p style="text-align: center;">Take a look at some of our key features</p>
@@ -94,7 +96,7 @@
 
                     <div class="col-lg-4 col-md-6">
                         <div class="single-key">
-                        <i class="fab fa-monero"></i>
+                            <i class="fab fa-monero"></i>
                             <h5>Neurologist</h5>
                         </div>
                     </div>
@@ -124,10 +126,10 @@
             </div>
         </div>
     </section>
-    
-    
+
+
     <!-- ************************* About Us Starts Here ************************** -->
-    
+
     <!-- <section>
         <div class="diamond-box-container">
             <div class="diamond">
@@ -180,11 +182,11 @@
         </div>
         </div>
     </section>    -->
-    
-    
-            <!--  ************************* Gallery Starts Here ************************** -->
-        <div id="gallery" class="gallery">    
-           <div class="container">
+
+
+    <!--  ************************* Gallery Starts Here ************************** -->
+    <div id="gallery" class="gallery">
+        <div class="container">
             <div class="col-md-12 my-4 shadow">
                 <div class="inner-title">
 
@@ -199,13 +201,13 @@
                         <button class="btn btn-default filter-button" data-filter="spray"> Neurology</button>
                         <button class="btn btn-default filter-button" data-filter="irrigation">Laboratry</button>
                     </div>
-                    <br/>
+                    <br />
                 </div>
                 <div class="row">
                     <div class="gallery_product col-lg-6 col-md-4 col-sm-4 col-xs-6 filter hdpe">
                         <img src="gallery/Cardiology.jpg" class="img-responsive">
                     </div>
-                    
+
                     <div class="gallery_product col-lg-6 col-md-4 col-sm-4 col-xs-6 filter hdpe">
                         <img src="gallery/Cardiology1.jpg" class="img-responsive" style="width: auto;">
                     </div>
@@ -225,7 +227,7 @@
                     <div class="gallery_product col-lg-4 col-md-4 col-sm-4 col-xs-6 filter sprinkle">
                         <img src="gallery/Dental2.jpg" class="img-responsive" style="width: auto;">
                     </div> -->
-                    
+
                     <!-- <div class="gallery_product col-lg-4 col-md-4 col-sm-4 col-xs-6 filter spray">
                         <img src="gallery/Neurology.jpg" class="img-responsive" style="width: auto;">
                     </div>
@@ -236,39 +238,41 @@
 
                     <div class="gallery_product col-lg-4 col-md-4 col-sm-4 col-xs-6 filter spray">
                         <img src="gallery/Neurology2.jpg" class="img-responsive" style="width: auto;"> -->
-                    </div>
                 </div>
             </div>
         </div>
     </div>
-        <!-- ######## Gallery End ####### -->
-    
-    
-     <!--  ************************* Contact Us Starts Here ************************** -->
-    
+    </div>
+    <!-- ######## Gallery End ####### -->
+
+
+    <!--  ************************* Contact Us Starts Here ************************** -->
+
     <section id="contact_us" class="contact">
         <div class="container">
             <div class="col-md-12 my-4 shadow">
                 <h2 style="text-align: center;">Get Help Today</h2>
                 <h4 style="text-align: center;">Don’t go through the process of recovery alone!!</h4>
                 <div class="row clearfix">
-                    <div class="col-md-6 col-sm-12"><p style="text-align: justify;">If you or your loved ones are <strong>struggling with addiction</strong> or psychiatric-mental health and need help. We'll help you find the best solution. Share your contact number to <b>receive a call</b> from our treatment specialist.</p></div>
-                        <div class="col-md-6 col-sm-12">
-                            <form id="enquiry-form" method="post" action>
-                                <input class="form-input" name="phoneNumber" type="text" placeholder="Enter Your Mobile Number" required>
-                                </br>
-                                </br>
-                                <textarea class="form-input" name="message" type="text" placeholder="Leave a Message" required></textarea>
-                                </br>
-                                </br>
-                                <button id="home-hero-callback" class="btn btn-primary" type="submit">Get a Call</button>
-                            </form>
-                        </div>
+                    <div class="col-md-6 col-sm-12">
+                        <p style="text-align: justify;">If you or your loved ones are <strong>struggling with addiction</strong> or psychiatric-mental health and need help. We'll help you find the best solution. Share your contact number to <b>receive a call</b> from our treatment specialist.</p>
+                    </div>
+                    <div class="col-md-6 col-sm-12">
+                        <form id="enquiry-form" method="post" action>
+                            <input class="form-input" name="phoneNumber" type="text" placeholder="Enter Your Mobile Number" required>
+                            </br>
+                            </br>
+                            <textarea class="form-input" name="message" type="text" placeholder="Leave a Message" required></textarea>
+                            </br>
+                            </br>
+                            <button id="home-hero-callback" class="btn btn-primary" type="submit">Get a Call</button>
+                        </form>
                     </div>
                 </div>
             </div>
         </div>
-            <!-- <div  class="col-sm-12 cop-ck">
+        </div>
+        <!-- <div  class="col-sm-12 cop-ck">
                 <form method="post">
                 <h2 >Contact Form</h2>
                     <div class="row cf-ro">
@@ -296,11 +300,11 @@
      
         </div> -->
     </section>
-    
-    
-    
-    
-    
+
+
+
+
+
     <!-- ################# Footer Starts Here#######################--->
 
 
@@ -337,6 +341,7 @@
             </div>
         </div>
     </footer>
- 
+
 </body>
+
 </html>
